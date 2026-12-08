@@ -137,14 +137,13 @@
 
         <h2>1. ข้อมูลที่ผู้ใช้กรอกภายในแอป</h2>
         <p>
-          แอปพลิเคชัน <strong>คุ้มกว่า (Cheapster)</strong> ไม่ต้องสมัครสมาชิกหรือเข้าสู่ระบบ
+          แอปพลิเคชัน <strong>คุ้มกว่า (Cheapster)</strong> ไม่มีโฆษณา และไม่ต้องสมัครสมาชิกหรือเข้าสู่ระบบ
           ข้อมูลปริมาณและราคาสินค้าที่ท่านกรอกเพื่อเปรียบเทียบความคุ้มค่าจะถูกคำนวณบนอุปกรณ์ของท่านเท่านั้น
           และไม่ถูกส่งหรือจัดเก็บบนเซิร์ฟเวอร์ภายนอก
         </p>
 
-        <h2>2. บริการจากบุคคลที่สาม (Third-Party Services)</h2>
+        <h2>2. บริการวิเคราะห์และวินิจฉัยข้อผิดพลาด (Third-Party Services)</h2>
         <ul>
-          <li><strong>Google AdMob:</strong> ใช้แสดงโฆษณาแบนเนอร์ภายในแอป อาจมีการเก็บ Advertising ID (<code>AD_ID</code>), ที่อยู่ IP, ข้อมูลอุปกรณ์ และการโต้ตอบกับโฆษณา</li>
           <li><strong>Firebase Analytics:</strong> ใช้เก็บสถิติการใช้งานแบบไม่ระบุตัวตน เช่น รุ่นอุปกรณ์ เวอร์ชัน OS และจำนวนการใช้งาน เพื่อพัฒนาแอป</li>
           <li><strong>Firebase Crashlytics:</strong> ใช้เก็บบันทึกข้อผิดพลาด (Crash Logs) และสถานะอุปกรณ์ขณะแอปขัดข้องเพื่อแก้ไขบั๊ก</li>
         </ul>
@@ -157,22 +156,15 @@
 
         <h2>3. สิทธิ์การใช้งาน (Permissions)</h2>
         <ul>
-          <li><code>INTERNET</code> และ <code>ACCESS_NETWORK_STATE</code> — สำหรับโหลดโฆษณาและส่งรายงานข้อผิดพลาด</li>
-          <li><code>com.google.android.gms.permission.AD_ID</code> — สำหรับตัวระบุโฆษณาของ Google Play Services</li>
+          <li><code>INTERNET</code> และ <code>ACCESS_NETWORK_STATE</code> — สำหรับส่งรายงานสถิติการใช้งานและข้อผิดพลาดของแอป</li>
         </ul>
 
-        <h2>4. การจัดการความเป็นส่วนตัวและโฆษณา</h2>
-        <p>
-          ท่านสามารถรีเซ็ตหรือจำกัดการปรับแต่งโฆษณาได้ที่การตั้งค่าอุปกรณ์ Android ของท่าน:
-          <strong>Settings → Google → Ads</strong>
-        </p>
-
-        <h2>5. ความเป็นส่วนตัวของเด็ก</h2>
+        <h2>4. ความเป็นส่วนตัวของเด็ก</h2>
         <p>
           แอปพลิเคชันนี้ไม่ได้มุ่งเป้าเพื่อเก็บรวบรวมข้อมูลส่วนบุคคลจากเด็กอายุต่ำกว่า 13 ปีโดยเจตนา
         </p>
 
-        <h2>6. ติดต่อผู้พัฒนา</h2>
+        <h2>5. ติดต่อผู้พัฒนา</h2>
         <p>อีเมลติดต่อ: <strong>[กรอกอีเมลติดต่อของคุณ เช่น your-email@example.com]</strong></p>
       </div>
 
@@ -186,13 +178,12 @@
 
         <h2>1. User-Entered Data</h2>
         <p>
-          <strong>Cheapster</strong> does not require account registration or sign-in.
+          <strong>Cheapster</strong> contains no ads and does not require account registration or sign-in.
           All product quantities and prices you enter are processed locally on your device only and are never uploaded to external servers.
         </p>
 
         <h2>2. Third-Party Services</h2>
         <ul>
-          <li><strong>Google AdMob:</strong> Displays banner ads and may collect Advertising ID (<code>AD_ID</code>), IP address, device information, and ad interaction diagnostics.</li>
           <li><strong>Firebase Analytics:</strong> Collects anonymized usage statistics (such as device model, OS version, and app events) to improve the app.</li>
           <li><strong>Firebase Crashlytics:</strong> Collects crash logs and stack traces when the app crashes to help fix bugs.</li>
         </ul>
@@ -205,22 +196,15 @@
 
         <h2>3. App Permissions</h2>
         <ul>
-          <li><code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code> — Required for loading ads and reporting crash diagnostics.</li>
-          <li><code>com.google.android.gms.permission.AD_ID</code> — Advertising ID permission for Google Mobile Ads &amp; Analytics.</li>
+          <li><code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code> — Required for reporting crash diagnostics and anonymized analytics.</li>
         </ul>
 
-        <h2>4. Your Privacy Choices</h2>
-        <p>
-          You can reset or opt out of personalized advertising in your Android device settings under
-          <strong>Settings → Google → Ads</strong>.
-        </p>
-
-        <h2>5. Children's Privacy</h2>
+        <h2>4. Children's Privacy</h2>
         <p>
           This application does not knowingly collect personal information from children under 13.
         </p>
 
-        <h2>6. Contact Us</h2>
+        <h2>5. Contact Us</h2>
         <p>Contact email: <strong>[your-email@example.com]</strong></p>
       </div>
     </main>
