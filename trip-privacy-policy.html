@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — หารค่าใช้จ่ายทริป (Trip Expense Calculator)</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f4f7f9;
+      --card: #ffffff;
+      --text: #111827;
+      --muted: #4b5563;
+      --accent: #0b6e4f;
+      --border: #cbd5e1;
+      --notice-bg: #ecfdf5;
+      --notice-border: #a7f3d0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0d1117;
+        --card: #161b22;
+        --text: #f0f6fc;
+        --muted: #9ca3af;
+        --accent: #6ee7b7;
+        --border: #30363d;
+        --notice-bg: #064e3b;
+        --notice-border: #065f46;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 40px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Thai", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrapper {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 12px;
+    }
+    .back-link {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+    .back-link:hover { text-decoration: underline; }
+    .lang-switch {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      background: var(--card);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 4px;
+    }
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font-weight: 700;
+      font-size: 0.82rem;
+      padding: 6px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: var(--accent);
+      color: #ffffff;
+    }
+    @media (prefers-color-scheme: dark) {
+      .lang-btn.active { color: #003826; }
+    }
+    .container {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+    }
+    h1 {
+      margin-top: 0;
+      color: var(--accent);
+      font-size: 1.6rem;
+    }
+    h2 {
+      margin-top: 1.75rem;
+      font-size: 1.15rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 1.5rem;
+    }
+    .notice {
+      background: var(--notice-bg);
+      border: 1px solid var(--notice-border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 1rem 0;
+    }
+    a { color: var(--accent); }
+    code {
+      background: rgba(127, 127, 127, 0.14);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.9em;
+    }
+    [data-lang] { display: none; }
+    html[lang="th"] [data-lang="th"] { display: block; }
+    html[lang="en"] [data-lang="en"] { display: block; }
+    span[data-lang] { display: none; }
+    html[lang="th"] span[data-lang="th"] { display: inline; }
+    html[lang="en"] span[data-lang="en"] { display: inline; }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <div class="top-bar">
+      <a class="back-link" id="backLink" href="index.html">
+        <span data-lang="th">← กลับหน้าหลัก</span>
+        <span data-lang="en">← Back to Home</span>
+      </a>
+      <div class="lang-switch" role="group" aria-label="Language switcher">
+        <button type="button" class="lang-btn" id="btn-th" onclick="setLang('th')">ไทย</button>
+        <button type="button" class="lang-btn" id="btn-en" onclick="setLang('en')">EN</button>
+      </div>
+    </div>
+
+    <main class="container">
+      <div data-lang="th">
+        <h1>นโยบายความเป็นส่วนตัว — หารค่าใช้จ่ายทริป (Trip Expense Calculator)</h1>
+        <p class="meta">
+          <strong>วันที่มีผลบังคับใช้:</strong> 8 ธันวาคม 2026<br />
+          <strong>Package Name:</strong> <code>com.pkstack.tripcalculator</code><br />
+          <strong>ผู้พัฒนา:</strong> Promsmily / PKStack
+        </p>
+
+        <h2>1. ข้อมูลที่เราจัดเก็บและประมวลผล</h2>
+        <p>
+          แอปพลิเคชัน <strong>หารค่าใช้จ่ายทริป (Trip Expense Calculator)</strong> สามารถใช้งานแบบออฟไลน์บนเครื่องได้โดยไม่ต้องเข้าสู่ระบบ
+          ข้อมูลที่ท่านสร้างในโหมดออฟไลน์ (เช่น สมุดรายชื่อเพื่อนและการตั้งค่าโหมดมืด) จะถูกเก็บไว้ในอุปกรณ์ของท่านเท่านั้น
+        </p>
+        <p>
+          หากท่านเลือกใช้งานฟีเจอร์ซิงก์ข้อมูลบนคลาวด์โดยเข้าสู่ระบบด้วย Google ระบบจะจัดเก็บข้อมูลดังต่อไปนี้:
+        </p>
+        <ul>
+          <li><strong>ข้อมูลบัญชีผู้ใช้ (ผ่าน Google Sign-In / Firebase Authentication):</strong> ชื่อแสดงผล, อีเมล, รหัสผู้ใช้ (Firebase UID) และรูปโปรไฟล์จากบัญชี Google เพื่อใช้ยืนยันตัวตนและแยกพื้นที่เก็บข้อมูลของท่าน</li>
+          <li><strong>ข้อมูลทริปและสมุดรายชื่อเพื่อน (บน Cloud Firestore):</strong> ชื่อทริป, รายชื่อสมาชิกในทริป, เบอร์พร้อมเพย์ที่ท่านกรอก, รายการค่าใช้จ่าย, ยอดสรุป และเวลาที่อัปเดต</li>
+          <li><strong>รูปภาพที่ท่านเลือกแนบ (Optional):</strong> รูปภาพใบเสร็จและรูปโปรไฟล์เพื่อนที่ท่านเลือกจากอุปกรณ์ เพื่อบันทึกประกอบรายการและซิงก์ข้ามอุปกรณ์</li>
+        </ul>
+
+        <h2>2. วัตถุประสงค์การใช้ข้อมูล</h2>
+        <ul>
+          <li>คำนวณการหารค่าใช้จ่ายและสรุปยอดการโอนเงินภายในทริป</li>
+          <li>บันทึก สำรอง และซิงก์ประวัติทริปกับสมุดรายชื่อเพื่อนของท่านผ่าน Cloud Firestore</li>
+          <li>สร้างข้อความและรูปภาพสรุปค่าใช้จ่ายเพื่อให้ท่านบันทึกหรือแชร์ต่อได้ตามต้องการ</li>
+        </ul>
+        <p>
+          เรา<strong>ไม่ขาย</strong> ไม่เช่า และไม่นำข้อมูลส่วนบุคคลของท่านไปใช้เพื่อการโฆษณาหรือการตลาด
+        </p>
+
+        <h2>3. บริการจากบุคคลที่สาม (Third-Party Services)</h2>
+        <p>แอปใช้บริการของ Google และ Firebase เพื่อระบบยืนยันตัวตนและการจัดเก็บข้อมูลบนคลาวด์ (ไม่มีโฆษณาภายในแอป):</p>
+        <ul>
+          <li><strong>Google Sign-In / Google Play Services:</strong> ใช้สำหรับการเข้าสู่ระบบด้วยบัญชี Google</li>
+          <li><strong>Firebase Authentication:</strong> ใช้จัดการสถานะการเข้าสู่ระบบอย่างปลอดภัย</li>
+          <li><strong>Cloud Firestore:</strong> ใช้เก็บข้อมูลทริปและสมุดรายชื่อเพื่อนของท่านแบบเข้ารหัสระหว่างการส่ง (HTTPS/TLS)</li>
+        </ul>
+        <p>
+          ศึกษารายละเอียดเพิ่มเติมได้ที่
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>
+          และ
+          <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy &amp; Security</a>
+        </p>
+
+        <h2>4. สิทธิ์การใช้งาน (Permissions)</h2>
+        <ul>
+          <li><code>INTERNET</code> และ <code>ACCESS_NETWORK_STATE</code> — สำหรับเข้าสู่ระบบ Google และซิงก์ข้อมูลกับ Cloud Firestore</li>
+          <li><strong>การเลือกรูปภาพ / บันทึกรูปภาพ:</strong> ใช้เฉพาะเมื่อท่านกดแนบรูปใบเสร็จ รูปโปรไฟล์เพื่อน หรือบันทึกรูปภาพสรุปยอดลงในเครื่อง (ผ่านตัวเลือกรูปภาพของระบบ และ MediaStore / FileProvider)</li>
+        </ul>
+
+        <h2 id="delete-account">5. การลบข้อมูลและการขอลบบัญชีผู้ใช้ (Data &amp; Account Deletion)</h2>
+        <div class="notice">
+          <p style="margin: 0 0 8px;"><strong>ท่านสามารถจัดการและลบข้อมูลของท่านได้ดังนี้:</strong></p>
+          <ul style="margin: 0; padding-left: 20px;">
+            <li><strong>ลบทริปหรือรายชื่อเพื่อน:</strong> สามารถลบประวัติทริปบนคลาวด์หรือลบรายชื่อเพื่อนได้โดยตรงภายในแอป</li>
+            <li><strong>ขอลบบัญชีผู้ใช้และข้อมูลทั้งหมดบนคลาวด์:</strong> ส่งอีเมลมาที่ <strong>[กรอกอีเมลติดต่อของคุณ เช่น your-email@example.com]</strong> โดยระบุหัวข้อ <em>"ขอลบบัญชีแอป หารค่าใช้จ่ายทริป"</em> พร้อมอีเมลบัญชี Google ที่ใช้เข้าสู่ระบบ เราจะดำเนินการลบข้อมูลบัญชี Firebase Auth และข้อมูลทั้งหมดใน Firestore ของท่านภายใน 7 วันทำการ</li>
+          </ul>
+        </div>
+
+        <h2>6. ความเป็นส่วนตัวของเด็ก</h2>
+        <p>
+          แอปพลิเคชันนี้ไม่ได้มุ่งเป้าเพื่อเก็บรวบรวมข้อมูลส่วนบุคคลจากเด็กอายุต่ำกว่า 13 ปีโดยเจตนา
+        </p>
+
+        <h2>7. ติดต่อผู้พัฒนา</h2>
+        <p>อีเมลติดต่อ: <strong>[กรอกอีเมลติดต่อของคุณ เช่น your-email@example.com]</strong></p>
+      </div>
+
+      <div data-lang="en">
+        <h1>Privacy Policy — Trip Expense Calculator</h1>
+        <p class="meta">
+          <strong>Effective Date:</strong> December 8, 2026<br />
+          <strong>Package Name:</strong> <code>com.pkstack.tripcalculator</code><br />
+          <strong>Developer:</strong> Promsmily / PKStack
+        </p>
+
+        <h2>1. Information We Collect and Process</h2>
+        <p>
+          <strong>Trip Expense Calculator</strong> can be used offline without signing in.
+          Data created in offline mode (such as your local Friend Book and theme preference) is stored only on your device.
+        </p>
+        <p>
+          If you choose to sign in with Google to use cloud backup and sync, the app processes and stores:
+        </p>
+        <ul>
+          <li><strong>Account Information (via Google Sign-In / Firebase Authentication):</strong> Display name, email address, Firebase User ID (UID), and profile photo URL to authenticate your account and isolate your private cloud data.</li>
+          <li><strong>Trip &amp; Friend Book Data (in Cloud Firestore):</strong> Trip names, member names, PromptPay numbers you enter, expense items, settlement summaries, and timestamps.</li>
+          <li><strong>Optional User-Selected Images:</strong> Receipt photos and friend avatar images that you choose from your device to attach to trips and sync across devices.</li>
+        </ul>
+
+        <h2>2. How We Use Your Data</h2>
+        <ul>
+          <li>To calculate group expense splits and minimize debt transfers.</li>
+          <li>To back up and sync your trips and friend book via Cloud Firestore.</li>
+          <li>To generate text and image summaries when you choose to save or share them.</li>
+        </ul>
+        <p>
+          We <strong>do not sell</strong>, rent, or use your personal data for advertising or marketing.
+        </p>
+
+        <h2>3. Third-Party Services</h2>
+        <p>The app contains no ads and uses Google/Firebase services strictly for authentication and cloud data sync:</p>
+        <ul>
+          <li><strong>Google Sign-In / Google Play Services:</strong> For signing in with your Google account.</li>
+          <li><strong>Firebase Authentication:</strong> For secure user session management.</li>
+          <li><strong>Cloud Firestore:</strong> For storing your trips and friend book, encrypted in transit (HTTPS/TLS).</li>
+        </ul>
+        <p>
+          Learn more at
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>
+          and
+          <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy &amp; Security</a>
+        </p>
+
+        <h2>4. App Permissions</h2>
+        <ul>
+          <li><code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code> — Required for Google Sign-In and Cloud Firestore synchronization.</li>
+          <li><strong>Media Selection / Image Saving:</strong> Accessed only when you choose to attach a receipt or avatar photo, or export a summary image to your device (via system picker, MediaStore, and FileProvider).</li>
+        </ul>
+
+        <h2 id="delete-account-en">5. Data Retention &amp; Account Deletion</h2>
+        <div class="notice">
+          <p style="margin: 0 0 8px;"><strong>You can manage or delete your data at any time:</strong></p>
+          <ul style="margin: 0; padding-left: 20px;">
+            <li><strong>Delete trips or friends:</strong> You can delete saved trips or friend entries directly inside the app.</li>
+            <li><strong>Request full account &amp; cloud data deletion:</strong> Email <strong>[your-email@example.com]</strong> with the subject <em>"Delete Account - Trip Expense Calculator"</em> and the Google email address used to sign in. We will permanently delete your Firebase Auth account and all associated Cloud Firestore data within 7 business days.</li>
+          </ul>
+        </div>
+
+        <h2>6. Children's Privacy</h2>
+        <p>
+          This application does not knowingly collect personal information from children under 13.
+        </p>
+
+        <h2>7. Contact Us</h2>
+        <p>Contact email: <strong>[your-email@example.com]</strong></p>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    function resolveInitialLang() {
+      const params = new URLSearchParams(window.location.search);
+      const queryLang = params.get('lang');
+      if (queryLang === 'en' || queryLang === 'th') return queryLang;
+      const saved = localStorage.getItem('cheapster_lang');
+      if (saved === 'en' || saved === 'th') return saved;
+      return navigator.language && navigator.language.toLowerCase().startsWith('th') ? 'th' : 'en';
+    }
+
+    function setLang(lang) {
+      document.documentElement.lang = lang;
+      localStorage.setItem('cheapster_lang', lang);
+      document.getElementById('btn-th').classList.toggle('active', lang === 'th');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('backLink').href = 'index.html?lang=' + lang;
+      document.title = lang === 'th'
+        ? 'นโยบายความเป็นส่วนตัว — หารค่าใช้จ่ายทริป'
+        : 'Privacy Policy — Trip Expense Calculator';
+    }
+
+    setLang(resolveInitialLang());
+  </script>
+</body>
+</html>

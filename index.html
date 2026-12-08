@@ -144,6 +144,18 @@
       color: var(--muted);
       font-size: 0.92rem;
     }
+    .section-divider {
+      margin: 34px 0 26px;
+      border: 0;
+      border-top: 1px solid var(--border);
+    }
+    .trip-accent {
+      background: #0d9488;
+      color: #ffffff;
+    }
+    @media (prefers-color-scheme: dark) {
+      .trip-accent { color: #042f2e; }
+    }
     footer {
       margin-top: 28px;
       text-align: center;
@@ -242,12 +254,96 @@
       </div>
     </section>
 
+    <hr class="section-divider" />
+
+    <section class="hero">
+      <svg class="app-icon" viewBox="0 0 108 108" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Trip Expense Calculator App Icon">
+        <defs>
+          <linearGradient id="tripBgGrad" x1="0" y1="0" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#0F172A" />
+            <stop offset="55%" stop-color="#115E59" />
+            <stop offset="100%" stop-color="#0D9488" />
+          </linearGradient>
+        </defs>
+        <rect width="108" height="108" rx="24" fill="url(#tripBgGrad)" />
+        <circle cx="82" cy="26" r="40" fill="#2DD4BF" fill-opacity="0.16" />
+        <rect x="28" y="26" width="52" height="58" rx="10" fill="#FFFFFF" fill-opacity="0.96" />
+        <rect x="38" y="38" width="20" height="4" rx="2" fill="#0F766E" />
+        <rect x="38" y="48" width="32" height="3.5" rx="1.75" fill="#CBD5E1" />
+        <rect x="38" y="57" width="26" height="3.5" rx="1.75" fill="#CBD5E1" />
+        <circle cx="67" cy="68" r="10" fill="#0D9488" />
+        <path d="M63 68 L66 71 L71.5 64.5" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+
+      <h1>
+        <span data-lang="th">หารค่าใช้จ่ายทริป (Trip Expense Calculator)</span>
+        <span data-lang="en">Trip Expense Calculator (หารค่าใช้จ่ายทริป)</span>
+      </h1>
+      <p class="subtitle">
+        <span data-lang="th">จดค่าใช้จ่ายทริปกับเพื่อน คำนวณส่วนแบ่งตามจำนวนคน เคลียร์ยอดโอนพร้อมเพย์ และแชร์สรุปได้ทันที</span>
+        <span data-lang="en">Track group trip expenses, split by headcount, minimize transfers, and share PromptPay summaries effortlessly.</span>
+      </p>
+
+      <div class="actions">
+        <a class="btn btn-primary trip-accent" href="https://play.google.com/store/apps/details?id=com.pkstack.tripcalculator" target="_blank" rel="noopener">
+          <span data-lang="th">ดาวน์โหลดบน Google Play</span>
+          <span data-lang="en">Get it on Google Play</span>
+        </a>
+        <a class="btn btn-secondary" id="tripPrivacyLink" href="trip-privacy-policy.html">
+          <span data-lang="th">นโยบายความเป็นส่วนตัว</span>
+          <span data-lang="en">Privacy Policy</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h2>
+          <span data-lang="th">หารตามคน &amp; เคลียร์ยอดอัจฉริยะ</span>
+          <span data-lang="en">Smart Group Splitting</span>
+        </h2>
+        <p>
+          <span data-lang="th">ปรับจำนวนหัวต่อสมาชิกได้อิสระ พร้อมอัลกอริทึมลดจำนวนครั้งการโอนเงินให้เหลือน้อยที่สุด</span>
+          <span data-lang="en">Adjust headcount per member and automatically minimize the number of transfers needed to settle up.</span>
+        </p>
+      </div>
+      <div class="card">
+        <h2>
+          <span data-lang="th">แชร์รูปสรุป &amp; ส่งเข้า LINE</span>
+          <span data-lang="en">Image &amp; LINE Export</span>
+        </h2>
+        <p>
+          <span data-lang="th">ส่งออกเป็นข้อความสรุปพร้อมเลขพร้อมเพย์ หรือสร้างภาพสรุปสวยงามสำหรับส่งในแชทกลุ่ม</span>
+          <span data-lang="en">Copy PromptPay-ready text summaries or generate clean summary images to save and share.</span>
+        </p>
+      </div>
+      <div class="card">
+        <h2>
+          <span data-lang="th">ออฟไลน์หรือซิงก์ Cloud</span>
+          <span data-lang="en">Offline or Cloud Sync</span>
+        </h2>
+        <p>
+          <span data-lang="th">ใช้งานได้ทันทีโดยไม่ต้องล็อกอิน หรือเข้าสู่ระบบด้วย Google เพื่อซิงก์ทริปและสมุดเพื่อนบนคลาวด์</span>
+          <span data-lang="en">Use offline without an account, or sign in with Google to back up trips and your friend book.</span>
+        </p>
+      </div>
+    </section>
+
     <footer>
       <p>
-        © 2026 Promsmily · Package: <code>com.promsmily.cheapster</code> ·
+        © 2026 Promsmily / PKStack
+      </p>
+      <p>
+        Cheapster (<code>com.promsmily.cheapster</code>) ·
         <a id="footerPrivacyLink" href="privacy-policy.html">
           <span data-lang="th">นโยบายความเป็นส่วนตัว</span>
           <span data-lang="en">Privacy Policy</span>
+        </a>
+        <br />
+        Trip Expense Calculator (<code>com.pkstack.tripcalculator</code>) ·
+        <a id="footerTripPrivacyLink" href="trip-privacy-policy.html">
+          <span data-lang="th">นโยบายความเป็นส่วนตัว &amp; การลบบัญชี</span>
+          <span data-lang="en">Privacy Policy &amp; Account Deletion</span>
         </a>
       </p>
     </footer>
@@ -268,12 +364,18 @@
       localStorage.setItem('cheapster_lang', lang);
       document.getElementById('btn-th').classList.toggle('active', lang === 'th');
       document.getElementById('btn-en').classList.toggle('active', lang === 'en');
-      const targetHref = 'privacy-policy.html?lang=' + lang;
-      document.getElementById('privacyLink').href = targetHref;
-      document.getElementById('footerPrivacyLink').href = targetHref;
+
+      const cheapsterHref = 'privacy-policy.html?lang=' + lang;
+      document.getElementById('privacyLink').href = cheapsterHref;
+      document.getElementById('footerPrivacyLink').href = cheapsterHref;
+
+      const tripHref = 'trip-privacy-policy.html?lang=' + lang;
+      document.getElementById('tripPrivacyLink').href = tripHref;
+      document.getElementById('footerTripPrivacyLink').href = tripHref;
+
       document.title = lang === 'th'
-        ? 'คุ้มกว่า (Cheapster) — เปรียบเทียบราคาต่อหน่วย'
-        : 'Cheapster (คุ้มกว่า) — Smart Unit Price Comparison';
+        ? 'Promsmily Apps — คุ้มกว่า (Cheapster) & หารค่าใช้จ่ายทริป'
+        : 'Promsmily Apps — Cheapster & Trip Expense Calculator';
     }
 
     setLang(resolveInitialLang());
